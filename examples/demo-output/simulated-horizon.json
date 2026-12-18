@@ -1,0 +1,22 @@
+{
+  "simulated": true,
+  "note": "offline fixture derived from the signed envelope, NOT a live testnet record",
+  "transaction": {
+    "hash": "59443c036827386d819a2c94e7cd884d2fb041db494dcc1f126fcb295d97a12d",
+    "successful": true,
+    "memo_type": "text",
+    "memo": "orb1:demo42:68bd9e646d",
+    "source_account": "GCRQHGJGCCC7LK22XD6YVS2PMPU74HAIQ6HAS4YTBQT2F4A2MKJSP76Z",
+    "created_at": "2026-12-18T02:23:10+00:00"
+  },
+  "operations": [
+    {
+      "type": "payment",
+      "from": "GCRQHGJGCCC7LK22XD6YVS2PMPU74HAIQ6HAS4YTBQT2F4A2MKJSP76Z",
+      "to": "GBPEOKQOK5ZTATJLOPQ5OQIGHA53NAZCAKSVH6ZTE3S6TBINZQQPGFOI",
+      "amount": "2.5",
+      "asset_type": "native",
+      "transaction_hash": "59443c036827386d819a2c94e7cd884d2fb041db494dcc1f126fcb295d97a12d"
+    }
+  ]
+}

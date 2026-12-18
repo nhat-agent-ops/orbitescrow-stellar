@@ -1,0 +1,43 @@
+{
+  "schema": "orbitescrow.verification/1",
+  "invoice_id": "demo42",
+  "tx_hash": "59443c036827386d819a2c94e7cd884d2fb041db494dcc1f126fcb295d97a12d",
+  "destination": "GBPEOKQOK5ZTATJLOPQ5OQIGHA53NAZCAKSVH6ZTE3S6TBINZQQPGFOI",
+  "amount_stroops": 25000000,
+  "memo": "orb1:demo42:68bd9e646d",
+  "checks": [
+    {
+      "check": "tx_successful",
+      "ok": true,
+      "detail": "successful=True"
+    },
+    {
+      "check": "memo_binding",
+      "ok": true,
+      "detail": "memo='orb1:demo42:68bd9e646d' expected='orb1:demo42:68bd9e646d'"
+    },
+    {
+      "check": "payment_destination_amount_asset",
+      "ok": true,
+      "detail": "1 payment op(s) pay 25000000 stroops native XLM to GBPEOKQOK5ZTATJLOPQ5OQIGHA53NAZCAKSVH6ZTE3S6TBINZQQPGFOI"
+    },
+    {
+      "check": "not_expired",
+      "ok": true,
+      "detail": "tx_created_at=1797560590 invoice_expires_at=1797564185"
+    },
+    {
+      "check": "tx_hash_not_replayed",
+      "ok": false,
+      "detail": "tx_hash=59443c036827386d819a2c94e7cd884d2fb041db494dcc1f126fcb295d97a12d"
+    },
+    {
+      "check": "invoice_not_already_settled",
+      "ok": false,
+      "detail": "invoice_id=demo42"
+    }
+  ],
+  "settled": false,
+  "escrow_decision": "HOLD",
+  "verified_at": 1797560585
+}

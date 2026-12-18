@@ -1,0 +1,15 @@
+{
+  "schema": "orbitescrow.invoice/1",
+  "invoice_id": "demo42",
+  "destination": "GBPEOKQOK5ZTATJLOPQ5OQIGHA53NAZCAKSVH6ZTE3S6TBINZQQPGFOI",
+  "amount_xlm": "2.5",
+  "amount_stroops": 25000000,
+  "asset": "XLM",
+  "network": "testnet",
+  "description": "AI agent data-labeling job #42",
+  "created_at": 1797560585,
+  "expires_at": 1797564185,
+  "status": "created",
+  "memo": "orb1:demo42:68bd9e646d",
+  "binding_hash": "68bd9e646d10f2ec6670b29142ab298d192096b081143e7f73e1f65a90ba2f64"
+}
